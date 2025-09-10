@@ -1,9 +1,11 @@
+/* Base reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Colors & variables */
 :root {
   --primary: #7749f8;
   --primary-light: #9775fa;
@@ -15,6 +17,7 @@
   --border: #e9ecef;
 }
 
+/* Body layout */
 body {
   font-family: sans-serif;
   background-color: #f1f3f5;
@@ -26,6 +29,7 @@ body {
   color: var(--dark);
 }
 
+/* Container */
 .todo-app {
   width: 100%;
   max-width: 500px;
@@ -35,10 +39,12 @@ body {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
+/* Header */
 .todo-header {
   background-color: var(--primary);
   color: white;
   padding: 20px 25px;
+  text-align: center;
 }
 
 .todo-header h1 {
@@ -52,6 +58,7 @@ body {
   opacity: 0.9;
 }
 
+/* Input Area */
 .task-input-area {
   padding: 20px 25px;
   display: flex;
@@ -84,17 +91,21 @@ body {
   border-radius: 6px;
   cursor: pointer;
   transition: all 0.2s;
+  flex-shrink: 0;
 }
 
 .task-input-area button:hover {
   background-color: var(--primary-light);
 }
 
+/* Filters */
 .task-filters {
   display: flex;
   gap: 15px;
   border-bottom: 1px solid var(--border);
   padding: 15px 25px;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .task-filter {
@@ -115,6 +126,7 @@ body {
   font-weight: 500;
 }
 
+/* Task list */
 .task-list-section {
   padding: 15px 0;
   max-height: 300px;
@@ -177,6 +189,7 @@ body {
   flex: 1;
   font-size: 1rem;
   transition: all 0.2s;
+  word-wrap: break-word;
 }
 
 .task-item.completed .task-text {
@@ -192,6 +205,7 @@ body {
   font-size: 16px;
   opacity: 0;
   transition: all 0.2s;
+  flex-shrink: 0;
 }
 
 .task-item:hover .remove-btn {
@@ -202,6 +216,7 @@ body {
   color: var(--danger);
 }
 
+/* No tasks */
 .no-tasks {
   display: flex;
   flex-direction: column;
@@ -221,6 +236,7 @@ body {
   display: none;
 }
 
+/* Footer */
 .todo-footer {
   display: flex;
   justify-content: space-between;
@@ -229,6 +245,8 @@ body {
   border-top: 1px solid var(--border);
   background-color: var(--light);
   font-size: 14px;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 #items-left {
@@ -245,4 +263,41 @@ body {
 
 #clear-completed:hover {
   color: var(--danger);
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 600px) {
+  .todo-header h1 {
+    font-size: 20px;
+  }
+
+  .task-input-area {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .task-input-area button {
+    width: 100%;
+    height: 40px;
+  }
+
+  .task-filters {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .task-text {
+    font-size: 0.9rem;
+  }
+
+  .todo-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #clear-completed {
+    align-self: flex-end;
+  }
 }
