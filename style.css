@@ -1,11 +1,9 @@
-/* Base reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Colors & variables */
 :root {
   --primary: #7749f8;
   --primary-light: #9775fa;
@@ -17,7 +15,6 @@
   --border: #e9ecef;
 }
 
-/* Body layout */
 body {
   font-family: sans-serif;
   background-color: #f1f3f5;
@@ -29,7 +26,6 @@ body {
   color: var(--dark);
 }
 
-/* Container */
 .todo-app {
   width: 100%;
   max-width: 500px;
@@ -39,7 +35,6 @@ body {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
-/* Header */
 .todo-header {
   background-color: var(--primary);
   color: white;
@@ -58,7 +53,6 @@ body {
   opacity: 0.9;
 }
 
-/* Input Area */
 .task-input-area {
   padding: 20px 25px;
   display: flex;
@@ -98,7 +92,6 @@ body {
   background-color: var(--primary-light);
 }
 
-/* Filters */
 .task-filters {
   display: flex;
   gap: 15px;
@@ -126,7 +119,6 @@ body {
   font-weight: 500;
 }
 
-/* Task list */
 .task-list-section {
   padding: 15px 0;
   max-height: 300px;
@@ -216,7 +208,6 @@ body {
   color: var(--danger);
 }
 
-/* No tasks */
 .no-tasks {
   display: flex;
   flex-direction: column;
@@ -236,7 +227,6 @@ body {
   display: none;
 }
 
-/* Footer */
 .todo-footer {
   display: flex;
   justify-content: space-between;
@@ -265,7 +255,6 @@ body {
   color: var(--danger);
 }
 
-/* 🔹 Responsive Design */
 @media (max-width: 600px) {
   .todo-header h1 {
     font-size: 20px;
